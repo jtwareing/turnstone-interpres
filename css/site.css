@@ -566,3 +566,22 @@ section.about { padding:56px 0; }
 @media(min-width:861px) { .ab .meaning { padding-top:94px; padding-bottom:24px; } }
 
 .ab .meaning .latin-word { color:var(--shore); }
+
+/* Legal information pages */
+.legal-main { background:var(--sand); min-height:70vh; padding:76px 0 96px; }
+.legal-content { max-width:860px; }
+.legal-content .eyebrow { margin-bottom:12px; }
+.legal-content h1 { margin-bottom:12px; }
+.legal-content .updated { color:var(--ink2); font-size:.92rem; margin-bottom:38px; }
+.legal-content section { padding:26px 30px; margin:0 0 16px; background:#fff; border:1px solid var(--line); border-radius:14px; }
+.legal-content h2 { font-size:1.35rem; font-weight:500; margin:0 0 12px; }
+.legal-content h3 { margin:22px 0 8px; }
+.legal-content p:last-child, .legal-content ul:last-child { margin-bottom:0; }
+.legal-content ul { padding-left:1.35rem; }
+.legal-content li { margin:.35em 0; }
+.legal-draft { border-left:4px solid var(--leg); background:#fff5e9; padding:16px 18px; margin:0 0 24px; border-radius:4px 10px 10px 4px; }
+.legal-draft strong { color:var(--leg-dark); }
+.legal-translation { color:var(--ink2); font-size:.94rem; }
+.legal-content a { overflow-wrap:anywhere; }
+.legal-nav { display:flex; flex-wrap:wrap; gap:18px; margin-top:28px; }
+@media(max-width:640px) { .legal-main { padding:48px 0 64px; } .legal-content section { padding:22px 20px; } }
